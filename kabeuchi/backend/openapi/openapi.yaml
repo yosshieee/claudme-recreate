@@ -1,0 +1,157 @@
+openapi: 3.0.3
+info:
+  title: Kabeuchi API
+  description: Kabeuchi 壁打ちアプリのバックエンドAPI
+  version: 1.0.0
+  contact:
+    name: Kabeuchi Team
+
+servers:
+  - url: http://localhost:8080
+    description: ローカル開発環境
+  - url: https://kabeuchi-api-XXXXXXXXXX-an.a.run.app
+    description: Cloud Run 本番環境
+
+paths:
+  /health:
+    get:
+      summary: ヘルスチェック
+      description: APIサーバーの稼働状態を確認
+      responses:
+        '200':
+          description: 正常稼働
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                    example: true
+                  timestamp:
+                    type: string
+                    format: date-time
+                  service:
+                    type: string
+                    example: kabeuchi-api
+
+  /coach/comment:
+    post:
+      summary: AIコーチの短文応答生成
+      description: ユーザーの入力に対してAIコーチが30文字以内の質問・コメントを返す
+      security:
+        - BearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - text
+                - sessionId
+              properties:
+                text:
+                  type: string
+                  description: ユーザーの入力テキスト
+                  example: "新しいプロジェクトを始めたいけど、何から手をつけていいかわからない"
+                sessionId:
+                  type: string
+                  description: セッションID（UUID推奨）
+                  example: "550e8400-e29b-41d4-a716-446655440000"
+                conversationHistory:
+                  type: string
+                  description: 過去の会話履歴（オプション）
+                  example: "ユーザー: 仕事で悩んでいます\nコーチ: 具体的にどんなことですか？"
+      responses:
+        '200':
+          description: 成功
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  reply:
+                    type: string
+                    description: AIコーチの応答
+                    example: "それは具体的にどういうことですか?"
+                  timestamp:
+                    type: string
+                    format: date-time
+        '400':
+          description: リクエストエラー
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: 認証エラー
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '500':
+          description: サーバーエラー
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+
+  /coach/summary:
+    post:
+      summary: 長文要約生成
+      description: 会話全体を分析して構造化された要約を生成
+      security:
+        - BearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - conversationText
+              properties:
+                conversationText:
+                  type: string
+                  description: 会話全文
+                sessionId:
+                  type: string
+                  description: セッションID
+      responses:
+        '200':
+          description: 成功
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  summary:
+                    type: string
+                    description: 構造化された要約
+                  timestamp:
+                    type: string
+                    format: date-time
+        '400':
+          description: リクエストエラー
+        '401':
+          description: 認証エラー
+        '500':
+          description: サーバーエラー
+
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: Firebase ID Token
+
+  schemas:
+    Error:
+      type: object
+      properties:
+        error:
+          type: string
+        message:
+          type: string

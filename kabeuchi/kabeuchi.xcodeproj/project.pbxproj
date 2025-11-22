@@ -1,0 +1,625 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6D3692682ED0BFFF00C72B83 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6D3692672ED0BFFF00C72B83 /* StoreKit.framework */; };
+		6DBDC0022EC01E5400E3083C /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 6DBDC0012EC01E5400E3083C /* FirebaseAuth */; };
+		6DBDC0042EC01E5400E3083C /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6DBDC0032EC01E5400E3083C /* FirebaseCore */; };
+		6DBDC0062EC01E5400E3083C /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 6DBDC0052EC01E5400E3083C /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6DC28B902E87BF360023F2D7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DC28B752E87BF340023F2D7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6DC28B7C2E87BF350023F2D7;
+			remoteInfo = kabeuchi;
+		};
+		6DC28B9A2E87BF360023F2D7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DC28B752E87BF340023F2D7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6DC28B7C2E87BF350023F2D7;
+			remoteInfo = kabeuchi;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6D3692672ED0BFFF00C72B83 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		6D3692692ED149DD00C72B83 /* Configuration.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Configuration.storekit; sourceTree = "<group>"; };
+		6DC28B7D2E87BF350023F2D7 /* kabeuchi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = kabeuchi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DC28B8F2E87BF360023F2D7 /* kabeuchiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = kabeuchiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DC28B992E87BF360023F2D7 /* kabeuchiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = kabeuchiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6DC28B7F2E87BF350023F2D7 /* kabeuchi */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = kabeuchi;
+			sourceTree = "<group>";
+		};
+		6DC28B922E87BF360023F2D7 /* kabeuchiTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = kabeuchiTests;
+			sourceTree = "<group>";
+		};
+		6DC28B9C2E87BF360023F2D7 /* kabeuchiUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = kabeuchiUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6DC28B7A2E87BF350023F2D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6DBDC0042EC01E5400E3083C /* FirebaseCore in Frameworks */,
+				6DBDC0022EC01E5400E3083C /* FirebaseAuth in Frameworks */,
+				6DBDC0062EC01E5400E3083C /* FirebaseFirestore in Frameworks */,
+				6D3692682ED0BFFF00C72B83 /* StoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DC28B8C2E87BF360023F2D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DC28B962E87BF360023F2D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6D3692662ED0BFFF00C72B83 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6D3692672ED0BFFF00C72B83 /* StoreKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6DC28B742E87BF340023F2D7 = {
+			isa = PBXGroup;
+			children = (
+				6D3692692ED149DD00C72B83 /* Configuration.storekit */,
+				6DC28B7F2E87BF350023F2D7 /* kabeuchi */,
+				6DC28B922E87BF360023F2D7 /* kabeuchiTests */,
+				6DC28B9C2E87BF360023F2D7 /* kabeuchiUITests */,
+				6D3692662ED0BFFF00C72B83 /* Frameworks */,
+				6DC28B7E2E87BF350023F2D7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6DC28B7E2E87BF350023F2D7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6DC28B7D2E87BF350023F2D7 /* kabeuchi.app */,
+				6DC28B8F2E87BF360023F2D7 /* kabeuchiTests.xctest */,
+				6DC28B992E87BF360023F2D7 /* kabeuchiUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6DC28B7C2E87BF350023F2D7 /* kabeuchi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6DC28BA32E87BF360023F2D7 /* Build configuration list for PBXNativeTarget "kabeuchi" */;
+			buildPhases = (
+				6DC28B792E87BF350023F2D7 /* Sources */,
+				6DC28B7A2E87BF350023F2D7 /* Frameworks */,
+				6DC28B7B2E87BF350023F2D7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6DC28B7F2E87BF350023F2D7 /* kabeuchi */,
+			);
+			name = kabeuchi;
+			packageProductDependencies = (
+				6DBDC0012EC01E5400E3083C /* FirebaseAuth */,
+				6DBDC0032EC01E5400E3083C /* FirebaseCore */,
+				6DBDC0052EC01E5400E3083C /* FirebaseFirestore */,
+			);
+			productName = kabeuchi;
+			productReference = 6DC28B7D2E87BF350023F2D7 /* kabeuchi.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6DC28B8E2E87BF360023F2D7 /* kabeuchiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6DC28BA62E87BF360023F2D7 /* Build configuration list for PBXNativeTarget "kabeuchiTests" */;
+			buildPhases = (
+				6DC28B8B2E87BF360023F2D7 /* Sources */,
+				6DC28B8C2E87BF360023F2D7 /* Frameworks */,
+				6DC28B8D2E87BF360023F2D7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6DC28B912E87BF360023F2D7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6DC28B922E87BF360023F2D7 /* kabeuchiTests */,
+			);
+			name = kabeuchiTests;
+			packageProductDependencies = (
+			);
+			productName = kabeuchiTests;
+			productReference = 6DC28B8F2E87BF360023F2D7 /* kabeuchiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6DC28B982E87BF360023F2D7 /* kabeuchiUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6DC28BA92E87BF360023F2D7 /* Build configuration list for PBXNativeTarget "kabeuchiUITests" */;
+			buildPhases = (
+				6DC28B952E87BF360023F2D7 /* Sources */,
+				6DC28B962E87BF360023F2D7 /* Frameworks */,
+				6DC28B972E87BF360023F2D7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6DC28B9B2E87BF360023F2D7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6DC28B9C2E87BF360023F2D7 /* kabeuchiUITests */,
+			);
+			name = kabeuchiUITests;
+			packageProductDependencies = (
+			);
+			productName = kabeuchiUITests;
+			productReference = 6DC28B992E87BF360023F2D7 /* kabeuchiUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6DC28B752E87BF340023F2D7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					6DC28B7C2E87BF350023F2D7 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					6DC28B8E2E87BF360023F2D7 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 6DC28B7C2E87BF350023F2D7;
+					};
+					6DC28B982E87BF360023F2D7 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 6DC28B7C2E87BF350023F2D7;
+					};
+				};
+			};
+			buildConfigurationList = 6DC28B782E87BF340023F2D7 /* Build configuration list for PBXProject "kabeuchi" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6DC28B742E87BF340023F2D7;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6DBDC0002EC01E5400E3083C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6DC28B7E2E87BF350023F2D7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6DC28B7C2E87BF350023F2D7 /* kabeuchi */,
+				6DC28B8E2E87BF360023F2D7 /* kabeuchiTests */,
+				6DC28B982E87BF360023F2D7 /* kabeuchiUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6DC28B7B2E87BF350023F2D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DC28B8D2E87BF360023F2D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DC28B972E87BF360023F2D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6DC28B792E87BF350023F2D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DC28B8B2E87BF360023F2D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DC28B952E87BF360023F2D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6DC28B912E87BF360023F2D7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6DC28B7C2E87BF350023F2D7 /* kabeuchi */;
+			targetProxy = 6DC28B902E87BF360023F2D7 /* PBXContainerItemProxy */;
+		};
+		6DC28B9B2E87BF360023F2D7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6DC28B7C2E87BF350023F2D7 /* kabeuchi */;
+			targetProxy = 6DC28B9A2E87BF360023F2D7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6DC28BA12E87BF360023F2D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6DC28BA22E87BF360023F2D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6DC28BA42E87BF360023F2D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"kabeuchi/Preview Content\"";
+				DEVELOPMENT_TEAM = XH925C28G9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "このアプリは音声録音機能により、あなたの考えを音声で記録し、要約を生成するためにマイクへのアクセスを必要とします。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "このアプリは録音した音声をテキストに変換するために音声認識を使用します。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomogaku.kabeuchi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6DC28BA52E87BF360023F2D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"kabeuchi/Preview Content\"";
+				DEVELOPMENT_TEAM = XH925C28G9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "このアプリは音声録音機能により、あなたの考えを音声で記録し、要約を生成するためにマイクへのアクセスを必要とします。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "このアプリは録音した音声をテキストに変換するために音声認識を使用します。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tomogaku.kabeuchi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6DC28BA72E87BF360023F2D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4ZR69W42Z7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kabeuchi.kabeuchiTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/kabeuchi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/kabeuchi";
+			};
+			name = Debug;
+		};
+		6DC28BA82E87BF360023F2D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4ZR69W42Z7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kabeuchi.kabeuchiTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/kabeuchi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/kabeuchi";
+			};
+			name = Release;
+		};
+		6DC28BAA2E87BF360023F2D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4ZR69W42Z7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kabeuchi.kabeuchiUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = kabeuchi;
+			};
+			name = Debug;
+		};
+		6DC28BAB2E87BF360023F2D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4ZR69W42Z7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kabeuchi.kabeuchiUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = kabeuchi;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6DC28B782E87BF340023F2D7 /* Build configuration list for PBXProject "kabeuchi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DC28BA12E87BF360023F2D7 /* Debug */,
+				6DC28BA22E87BF360023F2D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6DC28BA32E87BF360023F2D7 /* Build configuration list for PBXNativeTarget "kabeuchi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DC28BA42E87BF360023F2D7 /* Debug */,
+				6DC28BA52E87BF360023F2D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6DC28BA62E87BF360023F2D7 /* Build configuration list for PBXNativeTarget "kabeuchiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DC28BA72E87BF360023F2D7 /* Debug */,
+				6DC28BA82E87BF360023F2D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6DC28BA92E87BF360023F2D7 /* Build configuration list for PBXNativeTarget "kabeuchiUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DC28BAA2E87BF360023F2D7 /* Debug */,
+				6DC28BAB2E87BF360023F2D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6DBDC0002EC01E5400E3083C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6DBDC0012EC01E5400E3083C /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DBDC0002EC01E5400E3083C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		6DBDC0032EC01E5400E3083C /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DBDC0002EC01E5400E3083C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		6DBDC0052EC01E5400E3083C /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DBDC0002EC01E5400E3083C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6DC28B752E87BF340023F2D7 /* Project object */;
+}

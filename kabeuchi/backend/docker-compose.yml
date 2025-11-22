@@ -1,0 +1,37 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./src:/app/src
+      - ./package.json:/app/package.json
+      - /app/node_modules  # node_modulesは除外（ホストと競合しないように）
+    environment:
+      - NODE_ENV=development
+      - PORT=8080
+      - GCP_PROJECT_ID=kabeuchi-backend
+      # 本番のFirestoreとSecret Managerを使用
+      # ローカルFirestore Emulatorを使う場合は以下をコメントイン
+      # - FIRESTORE_EMULATOR_HOST=firestore:8081
+    env_file:
+      - .env.local  # オプション: ローカル環境変数ファイル
+    command: npm run dev
+    # Firestore Emulatorを使う場合はコメントイン
+    # depends_on:
+    #   - firestore
+
+  # Firestore Emulator（オプション）
+  # 本番Firestoreを使う場合はこのサービス全体をコメントアウト
+  # firestore:
+  #   image: gcr.io/google.com/cloudsdktool/google-cloud-cli:latest
+  #   ports:
+  #     - "8081:8081"  # Firestore Emulator
+  #     - "4000:4000"  # Emulator UI
+  #   command: >
+  #     gcloud emulators firestore start
+  #     --host-port=0.0.0.0:8081
+  #   environment:
+  #     - FIRESTORE_PROJECT_ID=kabeuchi-backend

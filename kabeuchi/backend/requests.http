@@ -1,0 +1,27 @@
+### ヘルスチェック
+GET http://localhost:8080/health
+
+###
+
+### AIコーチ短文応答（スタブ実装）
+POST http://localhost:8080/coach/comment
+Content-Type: application/json
+
+{
+  "text": "新しいプロジェクトを始めたいけど、何から手をつけていいかわからない",
+  "sessionId": "550e8400-e29b-41d4-a716-446655440000",
+  "conversationHistory": "ユーザー: 仕事で悩んでいます\nコーチ: 具体的にどんなことですか？"
+}
+
+###
+
+### 長文要約生成（スタブ実装）
+POST http://localhost:8080/coach/summary
+Content-Type: application/json
+
+{
+  "conversationText": "ユーザー: 新規事業について考えています\nコーチ: どんな事業ですか？\nユーザー: AIを使ったサービスです\nコーチ: 具体的には？",
+  "sessionId": "550e8400-e29b-41d4-a716-446655440000"
+}
+
+###

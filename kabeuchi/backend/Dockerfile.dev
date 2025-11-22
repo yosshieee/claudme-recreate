@@ -1,0 +1,24 @@
+# Node.js 18 ベースイメージ
+FROM node:18-slim
+
+# 作業ディレクトリ
+WORKDIR /app
+
+# package.json と package-lock.json をコピー
+COPY package*.json ./
+
+# 依存関係をインストール（開発依存関係も含む）
+RUN npm ci
+
+# アプリケーションコードをコピー（ボリュームマウントで上書きされる）
+COPY src/ ./src/
+
+# ポート 8080 を公開
+EXPOSE 8080
+
+# 環境変数
+ENV NODE_ENV=development
+ENV PORT=8080
+
+# nodemonで起動（ホットリロード有効）
+CMD ["npm", "run", "dev"]
